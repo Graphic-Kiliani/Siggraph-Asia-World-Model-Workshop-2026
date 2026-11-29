@@ -2,6 +2,8 @@
 
 **SIGGRAPH Asia 2026 · Kuala Lumpur, Malaysia**
 
+[**Visit the workshop website**](https://graphic-kiliani.github.io/Siggraph-Asia-World-Model-Workshop-2026/)
+
 **Wednesday, 2 December 2026 · 09:00–11:55 MYT (UTC+8)**  
 Conference Hall 3, Level 3, Kuala Lumpur Convention Centre
 
