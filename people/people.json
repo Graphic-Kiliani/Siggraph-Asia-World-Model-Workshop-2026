@@ -1,0 +1,112 @@
+[
+  {
+    "id": "minhyuk-sung",
+    "name": "Minhyuk Sung",
+    "role": "Speaker",
+    "affiliation": "KAIST",
+    "research": "Multimodal generation for images, video and 3D shapes",
+    "homepage": "https://mhsung.github.io/",
+    "photo": "minhyuk-sung.jpg",
+    "photoSource": "https://mhsung.github.io/assets/images/profile.png",
+    "photoPage": "https://mhsung.github.io/"
+  },
+  {
+    "id": "hao-zhang",
+    "name": "Hao (Richard) Zhang",
+    "role": "Speaker",
+    "affiliation": "Simon Fraser University",
+    "research": "Geometric modelling, spatial intelligence and computational design",
+    "homepage": "https://www.cs.sfu.ca/~haoz/",
+    "photo": "hao-zhang.jpg",
+    "photoSource": "https://www.cs.sfu.ca/~haoz/photos/haoz_pym.png",
+    "photoPage": "https://www.cs.sfu.ca/~haoz/"
+  },
+  {
+    "id": "gim-hee-lee",
+    "name": "Gim Hee Lee",
+    "role": "Speaker",
+    "affiliation": "National University of Singapore",
+    "research": "3D computer vision and robotic perception",
+    "homepage": "https://www.comp.nus.edu.sg/~leegh/",
+    "photo": "gim-hee-lee.jpg",
+    "photoSource": "https://www.comp.nus.edu.sg/~leegh/images/GimHeeLee.png",
+    "photoPage": "https://www.comp.nus.edu.sg/~leegh/"
+  },
+  {
+    "id": "tien-tsin-wong",
+    "name": "Tien-Tsin Wong",
+    "role": "Speaker",
+    "affiliation": "Monash University",
+    "research": "Generative AI and image-based rendering",
+    "homepage": "https://ttwong12.github.io/myself.html",
+    "photo": "tien-tsin-wong.jpg",
+    "photoSource": "https://research.monash.edu/files-asset/818498728/TTWongPhoto-819x1024.jpg",
+    "photoPage": "https://research.monash.edu/en/persons/tien-tsin-wong/"
+  },
+  {
+    "id": "guandao-yang",
+    "name": "Guandao Yang",
+    "role": "Speaker",
+    "affiliation": "The University of Texas at Austin",
+    "research": "Generative modelling of 3D geometry and spatial data",
+    "homepage": "https://www.guandaoyang.com/",
+    "photo": "guandao-yang.jpg",
+    "photoSource": "https://www.guandaoyang.com/assets/img/prof_pic.JPEG",
+    "photoPage": "https://www.guandaoyang.com/"
+  },
+  {
+    "id": "sunghyun-cho",
+    "name": "Sunghyun Cho",
+    "role": "Speaker",
+    "affiliation": "POSTECH",
+    "research": "Computational photography, neural rendering and 3D scene reconstruction",
+    "homepage": "https://scho.postech.ac.kr/",
+    "photo": "sunghyun-cho.jpg",
+    "photoSource": "https://cg.postech.ac.kr/wp-content/uploads/2021/07/headshot_480x300.jpg",
+    "photoPage": "https://cg.postech.ac.kr/ourteam/"
+  },
+  {
+    "id": "zhiyang-dou",
+    "name": "Zhiyang Dou",
+    "role": "Speaker",
+    "affiliation": "MIT CSAIL",
+    "research": "Physical simulation and robot learning",
+    "homepage": "https://frank-zy-dou.github.io/",
+    "photo": "zhiyang-dou.jpg",
+    "photoSource": "https://frank-zy-dou.github.io/files/Frank_avatar_2.png",
+    "photoPage": "https://frank-zy-dou.github.io/"
+  },
+  {
+    "id": "yuan-liu",
+    "name": "Yuan Liu",
+    "role": "Organiser",
+    "affiliation": "Hong Kong University of Science and Technology",
+    "research": "3D reconstruction and generative modelling",
+    "homepage": "https://liuyuan-pal.github.io/index.html",
+    "photo": "yuan-liu.jpg",
+    "photoSource": "https://liuyuan-pal.github.io/images/selfie-high-quality.jpg",
+    "photoPage": "https://liuyuan-pal.github.io/index.html"
+  },
+  {
+    "id": "cheng-lin",
+    "name": "Cheng Lin",
+    "role": "Organiser and host",
+    "affiliation": "Macau University of Science and Technology",
+    "research": "Geometric modelling, 3D vision and generative graphics",
+    "homepage": "https://clinplayer.github.io/",
+    "photo": "cheng-lin.jpg",
+    "photoSource": "https://clinplayer.github.io/source_files/portrait.png",
+    "photoPage": "https://clinplayer.github.io/"
+  },
+  {
+    "id": "yiheng-zhang",
+    "name": "Yiheng Zhang",
+    "role": "Organiser",
+    "affiliation": "Hong Kong University of Science and Technology",
+    "research": "3D scene generation and geometry processing",
+    "homepage": "https://graphic-kiliani.github.io/homepage/",
+    "photo": "yiheng-zhang.jpg",
+    "photoSource": "https://liuyuan-pal.github.io/students/yiheng%20zhang.jpg",
+    "photoPage": "https://liuyuan-pal.github.io/lab.html"
+  }
+]

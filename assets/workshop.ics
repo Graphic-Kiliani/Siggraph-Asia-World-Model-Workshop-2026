@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Graphics for World Models Workshop//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:graphics-for-world-models-20261202@workshop.local
+DTSTAMP:20261128T000000Z
+DTSTART:20261202T010000Z
+DTEND:20261202T035500Z
+SUMMARY:Graphics for World Models Workshop at SIGGRAPH Asia 2026
+LOCATION:Conference Hall 3\, Level 3\, Kuala Lumpur Convention Centre
+URL:https://graphic-kiliani.github.io/Siggraph-Asia-World-Model-Workshop-20
+ 26/
+END:VEVENT
+END:VCALENDAR
+
