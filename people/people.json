@@ -8,7 +8,10 @@
     "homepage": "https://mhsung.github.io/",
     "photo": "minhyuk-sung.jpg",
     "photoSource": "https://mhsung.github.io/assets/images/profile.png",
-    "photoPage": "https://mhsung.github.io/"
+    "photoPage": "https://mhsung.github.io/",
+    "bio": [
+      "Minhyuk Sung is an associate professor in the Graduate School of AI at KAIST. He earned his PhD at Stanford University and previously worked at Adobe Research. His research interests include 3D generation, geometry processing, neural representations, and efficient 3D learning."
+    ]
   },
   {
     "id": "hao-zhang",
@@ -19,7 +22,11 @@
     "homepage": "https://www.cs.sfu.ca/~haoz/",
     "photo": "hao-zhang.jpg",
     "photoSource": "https://www.cs.sfu.ca/~haoz/photos/haoz_pym.png",
-    "photoPage": "https://www.cs.sfu.ca/~haoz/"
+    "photoPage": "https://www.cs.sfu.ca/~haoz/",
+    "bio": [
+      "Hao (Richard) Zhang is a Distinguished University Professor in the School of Computing Science at Simon Fraser University, where he directs the GrUVi (Graphics U Vision) Lab. He is also Vice President of AI and R&D at Augmenta, where he leads the development of foundation models for construction. He was an Amazon Scholar from 2021 to 2025.",
+      "His research spans geometric and generative modeling, spatial and functional AI, 3D vision, geometric deep learning, and computational design and fabrication. He has published more than 200 papers, including 80 at SIGGRAPH and in ACM Transactions on Graphics. An IEEE Fellow and member of the ACM SIGGRAPH Academy, he served as Technical Papers Chair for SIGGRAPH 2025 and Assistant Chair for SIGGRAPH Asia 2024."
+    ]
   },
   {
     "id": "gim-hee-lee",
@@ -30,7 +37,11 @@
     "homepage": "https://www.comp.nus.edu.sg/~leegh/",
     "photo": "gim-hee-lee.jpg",
     "photoSource": "https://www.comp.nus.edu.sg/~leegh/images/GimHeeLee.png",
-    "photoPage": "https://www.comp.nus.edu.sg/~leegh/"
+    "photoPage": "https://www.comp.nus.edu.sg/~leegh/",
+    "bio": [
+      "Gim Hee Lee is an associate professor of computer science at the National University of Singapore, where he leads the Computer Vision and Robotic Perception Laboratory. He earned his PhD at ETH Zurich and previously worked at Mitsubishi Electric Research Laboratories. He studies how agents perceive and act in 3D environments, drawing on multiview geometry, neural 3D modeling, and robotic perception.",
+      "He serves as an associate editor for IEEE Transactions on Pattern Analysis and Machine Intelligence. He chaired 3DV 2025, served as a program chair for 3DV 2022, and will serve as a program chair for CVPR 2029."
+    ]
   },
   {
     "id": "tien-tsin-wong",
@@ -41,7 +52,11 @@
     "homepage": "https://ttwong12.github.io/myself.html",
     "photo": "tien-tsin-wong.jpg",
     "photoSource": "https://research.monash.edu/files-asset/818498728/TTWongPhoto-819x1024.jpg",
-    "photoPage": "https://research.monash.edu/en/persons/tien-tsin-wong/"
+    "photoPage": "https://research.monash.edu/en/persons/tien-tsin-wong/",
+    "bio": [
+      "Tien-Tsin Wong is Professor of Generative AI in the Department of Data Science and Artificial Intelligence at Monash University. He earned his BSc, MPhil, and PhD in computer science at the Chinese University of Hong Kong, where he was a professor from 1999 to 2024.",
+      "His work ranges from image-based relighting and ambient occlusion to computational manga, including automatic colorization and screentone manipulation. His recent video generation projects include DynamiCrafter, ToonCrafter, ViewCrafter, and MotionCanvas. He received the Young Researcher Award in 2004 and the IEEE Transactions on Multimedia Prize Paper Award in 2005."
+    ]
   },
   {
     "id": "guandao-yang",
@@ -52,7 +67,11 @@
     "homepage": "https://www.guandaoyang.com/",
     "photo": "guandao-yang.jpg",
     "photoSource": "https://www.guandaoyang.com/assets/img/prof_pic.JPEG",
-    "photoPage": "https://www.guandaoyang.com/"
+    "photoPage": "https://www.guandaoyang.com/",
+    "bio": [
+      "Guandao Yang is an assistant professor in the Chandra Family Department of Electrical and Computer Engineering at The University of Texas at Austin, where he directs the Spatial Physical Intelligence Lab.",
+      "His research brings together machine learning, computer vision, and computer graphics to develop data-efficient generative models for 3D shapes and physical systems. His work includes PointFlow, MeshFlow, and BlenderAlchemy."
+    ]
   },
   {
     "id": "sunghyun-cho",
@@ -63,7 +82,11 @@
     "homepage": "https://scho.postech.ac.kr/",
     "photo": "sunghyun-cho.jpg",
     "photoSource": "https://cg.postech.ac.kr/wp-content/uploads/2021/07/headshot_480x300.jpg",
-    "photoPage": "https://cg.postech.ac.kr/ourteam/"
+    "photoPage": "https://cg.postech.ac.kr/ourteam/",
+    "bio": [
+      "Sunghyun Cho is an associate professor in the Department of Computer Science and Engineering and the Graduate School of Artificial Intelligence at Pohang University of Science and Technology (POSTECH), where he earned his PhD in computer science in 2012. He previously held positions at DGIST, Samsung Electronics, and Adobe Research, and was a visiting scholar at the University of California San Diego from September 2025 to August 2026.",
+      "He studies how to capture, generate, and manipulate visual content. His research spans computational photography, computer vision, 3D scene reconstruction, neural rendering, and generative models. His work includes Fast Motion Deblurring and the RealBlur benchmark."
+    ]
   },
   {
     "id": "zhiyang-dou",
@@ -74,7 +97,11 @@
     "homepage": "https://frank-zy-dou.github.io/",
     "photo": "zhiyang-dou.jpg",
     "photoSource": "https://frank-zy-dou.github.io/files/Frank_avatar_2.png",
-    "photoPage": "https://frank-zy-dou.github.io/"
+    "photoPage": "https://frank-zy-dou.github.io/",
+    "bio": [
+      "Zhiyang (Frank) Dou is a PhD student at MIT CSAIL, advised by Wojciech Matusik. He works with the Computational Design and Fabrication Group and the Computer Graphics Group. He earned his MPhil at the University of Hong Kong, where he worked with Taku Komura and Wenping Wang.",
+      "His research focuses on scalable methods for physics-based simulation, robotics, neurosymbolic and physical AI, character animation, geometric computing, and human behavior modeling. He co-developed Wonder3D, a method for generating 3D content from a single image. His work received the Best Paper Award at SIGGRAPH 2023 and the Outstanding Systems Paper Award at RSS 2026."
+    ]
   },
   {
     "id": "yuan-liu",
